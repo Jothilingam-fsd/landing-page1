@@ -1,0 +1,834 @@
+/* ----- GLOBAL RESET ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #ffffff;
+}
+
+/* ----- HEADER WRAPPER ----- */
+.Herosection {
+  width: 100%;
+  padding: 20px 0 60px 0;
+}
+
+/* ----- HEADER MAIN CONTAINER ----- */
+.header {
+  width: 1170px;
+  height: 114px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ----- LOGO ----- */
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+/* ----- NAV MENU ----- */
+.menu {
+  display: flex;
+  gap: 45px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #2d2d2d;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.menu a:hover {
+  color: #FD8D3A;
+}
+
+/* ----- NAV BUTTONS (Login + Signup) ----- */
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #FD8D3A;
+  cursor: pointer;
+}
+
+.signup {
+  width: 150px;
+  height: 48px;
+  background: #FD8D3A;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.signup:hover {
+  background: #ff7a12;
+}
+
+/* ----- HERO SECTION ----- */
+.hero {
+  width: 1170px;
+  margin: 60px auto 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ----- HERO TEXT ----- */
+.hero-text {
+  max-width: 520px;
+}
+
+.hero-text h1 {
+  font-size: 54px;
+  line-height: 68px;
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+.hero-text h1 span {
+  color: #FD8D3A;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #555;
+  line-height: 28px;
+}
+
+.discover {
+  margin-top: 35px;
+  width: 180px;
+  height: 55px;
+  background: #FD8D3A; 
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* .discover:hover {
+  background: #ff7b1a;
+} */
+
+/* ----- HERO IMAGE ----- */
+.hero-image img {
+  width: 530px;
+  height: auto;
+}
+.searchbar {
+  width: 85%;
+  max-width: 900px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.search-item h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-item p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #777;
+}
+
+.arrow {
+  font-size: 14px;
+  color: #ff6a2e;
+}
+
+.search-item {
+  flex: 1;
+}
+
+.search-btn {
+  background: #ff6a2e;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #ff4f04;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .searchbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .search-btn {
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+/* Section background */
+.things {
+  background: #f7f8fc;
+  padding: 70px 0;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+.things-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.things-header h1 span {
+  color: #ff6a2e;
+  margin-left: 5px;
+}
+
+.things-header p {
+  font-size: 16px;
+  color: #777;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Cards container */
+.things-cards {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  width: 300px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background swirl inside card */
+.card::after {
+  content: "";
+  position: absolute;
+  right: -40px;
+  bottom: -20px;
+  width: 180px;
+  height: 120px;
+  background: url("./assets/swirl.png"); /* optional if you have swirl image */
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.2;
+}
+
+.card img {
+  width: 45px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.card p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .things-header h1 {
+    font-size: 30px;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+
+/* Main section */
+.exclusive-deals {
+  padding: 80px 0;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Heading */
+.exclusive-deals h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.exclusive-deals h2 span {
+  color: #ff6a2e;
+  margin-left: 8px;
+}
+
+.exclusive-deals p {
+  font-size: 15px;
+  color: #666;
+  margin-top: 10px;
+}
+
+/* Cards container */
+.deals-cards {
+  margin-top: 40px;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.deal-card {
+  width: 260px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.2s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+.deal-card:hover {
+  transform: translateY(-4px);
+}
+
+.img-box {
+  position: relative;
+}
+
+.img-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px 14px 0 0;
+}
+
+/* Hover button */
+.hover-card .book-btn {
+  position: absolute;
+  bottom: 65px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ff6a2e;
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  display: none;
+}
+
+.hover-card:hover .book-btn {
+  display: block;
+}
+
+.card-info {
+  padding: 15px;
+}
+
+/* TITLE + RATING FLEX */
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-row h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rating img {
+  width: 16px;
+}
+
+/* LOCATION ROW */
+.loc {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #757575;
+  font-size: 14px;
+}
+
+.loc img {
+  width: 14px;
+}
+
+/* PRICE ROW */
+.price {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.price .old {
+  text-decoration: line-through;
+  color: #9e9e9e;
+  font-size: 14px;
+}
+
+.price .new {
+  background: #ffe3d3;
+  color: #ff6a2e;
+  padding: 3px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .deal-card {
+    width: 90%;
+  }
+
+  .exclusive-deals h2 {
+    font-size: 30px;
+  }
+}
+
+/* ---------------------- Vacation Section ---------------------- */
+
+.vacation-section {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.title {
+  font-size: 38px;
+  font-weight: 600;
+}
+
+.title span {
+  color: #ff6a2e;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #666;
+}
+
+.cards-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+}
+
+.vac-card {
+  width: 260px;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  transition: .2s;
+}
+
+.vac-card:hover {
+  transform: translateY(-4px);
+}
+
+.vac-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.vac-body {
+  padding: 15px;
+  text-align: left;
+}
+
+.vac-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vac-top h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.price {
+  color: #ff6a2e;
+  font-weight: 600;
+}
+
+.vac-info {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #777;
+}
+
+.vac-info img {
+  width: 14px;
+  margin-right: 5px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+}
+
+.rating img {
+  width: 15px;
+  margin-right: 5px;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: #ff6a2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.nav-btn img {
+  width: 18px;
+}
+
+.left {
+  background: #ffffff;
+  border: 1px solid #eee;
+}
+
+.right {
+  background: #ff6a2e;
+}
+
+/* ---------------------- Testimonial Section ---------------------- */
+
+.testimonial {
+  margin-top: 120px;
+  padding: 80px 12%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.test-left h2 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.test-left span {
+  color: #ff6a2e;
+}
+
+.test-sub {
+  margin-top: 15px;
+  color: #666;
+}
+
+.test-card {
+  width: 360px;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+.test-user {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  position: absolute;
+  left: -28px;
+  top: -28px;
+}
+
+.test-text {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+.test-user-info {
+  margin-top: 15px;
+}
+
+.test-user-info h4 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.test-user-info span {
+  color: #888;
+  font-size: 13px;
+}
+
+.blog-section {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.blog-title {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+
+.blog-title span {
+    color: #ff6a2e;
+}
+
+.blog-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.blog-card {
+    width: 250px;
+    text-align: left;
+}
+
+.blog-img img {
+    width: 100%;
+    height: 170px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.blog-heading {
+    font-size: 16px;
+    margin-top: 15px;
+    line-height: 1.5;
+    color: #222;
+}
+
+.blog-date {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* Dots */
+.dots {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.dots span {
+    width: 8px;
+    height: 8px;
+    background: #ddd;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dots .active {
+    background: #ff6a2e;
+}
+
+/* ============================
+   SUBSCRIBE SECTION
+============================= */
+.subscribe-section {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0;
+    background: #f7f9fd;
+}
+
+.subscribe-box {
+    background: #ff7d3b;
+    width: 70%;
+    padding: 50px;
+    border-radius: 12px;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.subscribe-box h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* Email input */
+.subscribe-input {
+    background: #fff;
+    width: 60%;
+    margin: 0 auto;
+    border-radius: 8px;
+    display: flex;
+    padding: 5px;
+}
+
+.subscribe-input input {
+    width: 100%;
+    border: none;
+    padding: 14px;
+    outline: none;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.subscribe-input button {
+    background: #ff7d3b;
+    color: #fff;
+    border: none;
+    padding: 0 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ============================
+   FOOTER SECTION
+============================= */
+.footer {
+    background: #f7f9fd;
+    padding: 40px 80px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Brand Block */
+.footer-brand h3 {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+}
+
+.footer-brand p {
+    margin: 15px 0 25px;
+    color: #666;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    
+}
+
+.social-icons span {
+    width: 35px;
+    height: 35px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    object-fit: cover;
+}
+.social-icons span img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+/* Columns */
+.footer-column h4 {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin: 8px 0;
+    color: #666;
+    cursor: pointer;
+}
+
+hr {
+    margin: 30px 0;
+    border: 1px solid #ddd;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    font-size: 14px;
+}
+
